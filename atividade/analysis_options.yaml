@@ -1,0 +1,19 @@
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - web/**
+    - windows/**
+include: package:flutter_lints/flutter.yaml
+
+# Estilo das aulas: sem const e sem key nos construtores.
+linter:
+  rules:
+    prefer_const_constructors: false
+    prefer_const_literals_to_create_immutables: false
+    prefer_const_constructors_in_immutables: false
+    use_key_in_widget_constructors: false
+    library_private_types_in_public_api: false
+    avoid_print: false
+    file_names: false
+    prefer_interpolation_to_compose_strings: false
